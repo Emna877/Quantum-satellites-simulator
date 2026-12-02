@@ -1,5 +1,7 @@
 ﻿# Quantum Satellites Simulator
 
+![Threat Analysis Console showing the Orekit orbit over the Tunis ground station](docs/console.png)
+
 A reproducible satellite cybersecurity threat-analysis platform. It compares three ways to establish a secret key between a low-Earth-orbit satellite and a ground station in Tunis, on the same Orekit orbit and the same passes, under controlled attacks:
 
 1. **Pre-quantum classical**: ECDH P-256 over the RF link (breakable by a future quantum computer).
